@@ -8,7 +8,7 @@ News can be found here [https://sma-partner.com/en/software/research-development
 
 # Documentation
 
-The documentation for using the py_client is shipped with our Viriato software release to our partners. 
+The full documentation for the py_client incl. API description is shipped with our Viriato software release to our partners. 
 
 # Sample Projects
 
