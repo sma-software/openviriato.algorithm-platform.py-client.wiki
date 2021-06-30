@@ -14,6 +14,6 @@ The documentation for using the py_client is shipped with our Viriato software r
 
 coming soon ...
 
-h1. Contact
+# Contact
 
 coming soon ...
