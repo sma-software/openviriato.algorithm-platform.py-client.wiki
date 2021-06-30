@@ -1,0 +1,1 @@
+![#openviriato](https://github.com/sma-software/openviriato.algorithm-platform.py-client/blob/main/openviriato_400px.png)
