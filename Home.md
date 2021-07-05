@@ -12,7 +12,7 @@ The full documentation for the py_client incl. API description is shipped with o
 
 # Sample Projects
 
-* Master Thesis Project 2021 (by Benoit Pahud), École polytechnique fédérale de Lausanne, Switzerland (EPFL):
+* Master Thesis Project 2021 (by B. Pahud), École polytechnique fédérale de Lausanne, Switzerland (EPFL):
   _Railway timetable rescheduling with capacity constraint._ https://github.com/BenMobility/master-thesis-code.git
 
 # Contact
