@@ -13,7 +13,7 @@ The full documentation for the py_client incl. API description is shipped with o
 # Sample Projects
 
 * Master Thesis Project 2021 (tba), École polytechnique fédérale de Lausanne, Switzerland (EPFL):
-  _title tba._ https://github.com/BenMobility/master-thesis-code.git
+  _title tba._ https://github.com/BenMobility/master-thesis-code
 
 # Contact
 
