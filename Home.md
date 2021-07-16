@@ -16,4 +16,4 @@ The full documentation for the py_client incl. API description is shipped with o
 
 # Contact
 
-coming soon ...
+Do not hesitate to contact us at [openviriato@sma-partner.com](mailto://openviriato@sma-partner.com).
