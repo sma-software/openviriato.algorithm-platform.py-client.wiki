@@ -4,7 +4,7 @@ Read more about it [on our homepage](https://sma-partner.com/en/software/researc
 
 # News
 
-News can be found here [https://sma-partner.com/en/software/research-development/openviriato](https://sma-partner.com/en/software/research-development/openviriato)
+News can be found here [https://sma-partner.com/en/software/research-development/openviriato](https://sma-partner.com/en/software/research-development/openviriato).
 
 # Documentation
 
