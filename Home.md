@@ -12,7 +12,7 @@ The full documentation for the py_client incl. API description is shipped with o
 
 # Sample Projects
 
-* PAHUD, Benoit. _Railway timetable rescheduling with capacity constraint_, (Master Thesis). École polytechnique fédérale de Lausanne, Switzerland (EPFL), 2021. _https://github.com/BenMobility/master-thesis-code_. Last retrieved 13.07.2021. Link to thesis _tba_.
+* PAHUD, Benoit. _Railway timetable rescheduling with capacity constraint_, (Master Thesis). École polytechnique fédérale de Lausanne, Switzerland (EPFL), 2021. _https://github.com/BenMobility/master-thesis-code_. Last retrieved 13.07.2021. [Link to thesis](https://slsp-epfl.primo.exlibrisgroup.com/permalink/41SLSP_EPF/po9cpk/cdi_epfl_infoscience_oai_infoscience_epfl_ch_287224). Last retrieved 20.10.2021.
 
 # Contact
 
